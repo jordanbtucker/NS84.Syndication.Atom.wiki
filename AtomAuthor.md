@@ -4,10 +4,10 @@ Represents an author of an Atom feed or entry.
 
 # Inheritance Hierarchy
 
-System.Object
-&nbsp;&nbsp;NS84.Syndication.Atom.AtomNode
-&nbsp;&nbsp;&nbsp;&nbsp;NS84.Syndication.Atom.AtomExtensionContainerNode
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;NS84.Syndication.Atom.AtomPersonNode
+System.Object<br>
+&nbsp;&nbsp;NS84.Syndication.Atom.AtomNode<br>
+&nbsp;&nbsp;&nbsp;&nbsp;NS84.Syndication.Atom.AtomExtensionContainerNode<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;NS84.Syndication.Atom.AtomPersonNode<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;NS84.Syndication.Atom.AtomAuthor
 
 **Namespace:** NS84.Syndication.Atom
