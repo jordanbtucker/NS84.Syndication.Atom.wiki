@@ -7,11 +7,11 @@ user agents.
 
 An Atom Feed Document is a representation of an Atom feed, including metadata
 about the feed, and some or all of the entries associated with it. Its root is
-the atom:feed element represented by **AtomFeed**. The "atom:feed" element is
-the document (i.e., top-level) element of an Atom Feed Document, acting as a
-container for metadata and data associated with the feed. Its element children
-consist of metadata elements followed by zero or more atom:entry child elements
-represented by [AtomEntry](AtomEntry)
+the atom:feed element represented by the **AtomFeed** class. The "atom:feed"
+element is the document (i.e., top-level) element of an Atom Feed Document,
+acting as a container for metadata and data associated with the feed. Its
+element children consist of metadata elements followed by zero or more
+atom:entry child elements represented by [AtomEntry](AtomEntry).
 
 The following example demonstrates how to create a brief, single-entry Atom Feed
 Document.
