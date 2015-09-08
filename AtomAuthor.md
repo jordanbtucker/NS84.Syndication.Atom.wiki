@@ -11,6 +11,8 @@ NS84.Syndication.Atom.AtomPersonNode
 NS84.Syndication.Atom.AtomAuthor
 
 **Namespace:** NS84.Syndication.Atom
+
 **Assembly:** NS84.Syndication.Atom (in NS84.Syndication.Atom.dll)
 
 ## Syntax
+
