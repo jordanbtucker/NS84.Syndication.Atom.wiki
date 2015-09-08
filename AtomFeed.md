@@ -59,11 +59,9 @@ feed.xml (formatted for display)
 </feed>
 ```
 
-## Members
+## Constructors
 
-### Constructors
-
-#### AtomFeed([AtomId](AtomId), [AtomTitle](AtomTitle), [AtomUpdated](AtomUpdated))
+### AtomFeed([AtomId](AtomId), [AtomTitle](AtomTitle), [AtomUpdated](AtomUpdated))
 
 According to the Atom standard, an atom:feed element requires one child atom:id
 element and one atom:title element, represented by [AtomId](AtomId) and
