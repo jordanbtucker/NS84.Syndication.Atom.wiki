@@ -43,7 +43,7 @@ feed.xml (formatted for display)
   <id>urn:uuid:60a76c80-d399-11d9-b93C-0003939e0af6</id>
   <title>Example Feed</title>
   <updated>2003-12-13T18:30:02Z</updated>
-  <generator uri="http://nerdsince1984.com" version="1.0">
+  <generator uri="http://ns84.com" version="1.0">
     NS84.Syndication.Atom</generator>
   <link href="http://example.org/" />
   <author>
