@@ -1,43 +1,22 @@
-The "atom:content" element either contains or links to the content of the entry.
-**AtomOutOfLineContent** represents an atom:content element that links to the
-content of the entry. For documentation on managing contained content, see
-[AtomInlineContent](AtomInlineContent).
+# AtomOutOfLineContent Class
 
-The following examples demonstrate how to create different types of out-of-line
-content.
+Represents the out-of-line content of an Atom entry.
+
+## Inheritance Hierarchy
+
+[System.Object](Object)<br>
+&nbsp;&nbsp;[NS84.Syndication.Atom.AtomNode](AtomNode)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[NS84.Syndication.Atom.AtomContent](AtomContent)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;NS84.Syndication.Atom.AtomOutOfLineContent
+
+**Namespace:** NS84.Syndication.Atom<br>
+**Assembly:** NS84.Syndication.Atom (in NS84.Syndication.Atom.dll)
+
+## Syntax
 
 ```cs
-AtomOutOfLineContent text = new AtomOutOfLineContent(
-  "http://example.org/text-content.txt", "text/plain");
-
-AtomOutOfLineContent html = new AtomOutOfLineContent(
-  "http://example.org/html-content.htm", "text/html");
-
-AtomOutOfLineContent xhtml = new AtomOutOfLineContent(
-  "http://example.org/xhtml-content.htm", "application/xhtml+xml");
-
-AtomOutOfLineContent jpeg = new AtomOutOfLineContent(
-  "http://example.org/jpeg-content.jpg", "image/jpeg");
-
-Console.WriteLine(text.ToXml());
-Console.WriteLine(html.ToXml());
-Console.WriteLine(xhtml.ToXml());
-Console.WriteLine(jpeg.ToXml());
+public class AtomOutOfLineContent : AtomContent
 ```
 
-Output (formatted for display)
+## Constructors
 
-```xml
-<content type="text/plain"
-         src="http://example.org/text-content.txt"
-         xmlns="http://www.w3.org/2005/Atom" />
-<content type="text/html"
-         src="http://example.org/html-content.htm"
-         xmlns="http://www.w3.org/2005/Atom" />
-<content type="application/xhtml+xml"
-         src="http://example.org/xhtml-content.htm"
-         xmlns="http://www.w3.org/2005/Atom" />
-<content type="image/jpeg"
-         src="http://example.org/jpeg-content.jpg"
-         xmlns="http://www.w3.org/2005/Atom" />
-```
