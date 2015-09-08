@@ -55,3 +55,6 @@ AtomEntry entry2 = new AtomEntry(new AtomId("http://example.org/entry"),
                                  new AtomTitle("Example Entry"),
                                  new AtomUpdated(DateTime.UtcNow));
 ```
+
+[System.String]: https://msdn.microsoft.com/en-us/library/system.string(v=vs.110).aspx
+[System.DateTime]: https://msdn.microsoft.com/en-us/library/system.datetime(v=vs.110).aspx
