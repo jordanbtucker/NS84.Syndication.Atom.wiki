@@ -72,9 +72,6 @@ be coerced from a [DateTime](System.DateTime). This makes it possible to
 construct an **AtomFeed** using two **strings** and a **DateTime** instead of
 constructing an **AtomId**, an **AtomTitle**, and an **AtomUpdated**.
 
-[System.String]: https://msdn.microsoft.com/en-us/library/system.string(v=vs.110).aspx
-[System.DateTime]: https://msdn.microsoft.com/en-us/library/system.datetime(v=vs.110).aspx
-
 The following example demonstrates the benefits of using type coercion.
 
 ```cs
@@ -88,3 +85,6 @@ AtomFeed feed2 = new AtomFeed(new AtomId("http://example.org/feed"),
                               new AtomTitle("Example Feed"),
                               new AtomUpdated(DateTime.UtcNow));
 ```
+
+[System.String]: https://msdn.microsoft.com/en-us/library/system.string(v=vs.110).aspx
+[System.DateTime]: https://msdn.microsoft.com/en-us/library/system.datetime(v=vs.110).aspx
