@@ -17,15 +17,17 @@ The following example demonstrates how to create a brief, single-entry Atom Feed
 Document.
 
 ```cs
-AtomFeed feed = new AtomFeed("urn:uuid:60a76c80-d399-11d9-b93C-0003939e0af6",
-                             "Example Feed",
-                             new DateTime(2003, 12, 13, 18, 30, 2, DateTimeKind.Utc));
+AtomFeed feed = new AtomFeed(
+    "urn:uuid:60a76c80-d399-11d9-b93C-0003939e0af6",
+    "Example Feed",
+    new DateTime(2003, 12, 13, 18, 30, 2, DateTimeKind.Utc));
 feed.Add(new AtomLink("http://example.org/"));
 feed.Add(new AtomAuthor("John Doe"));
 
-AtomEntry entry = new AtomEntry("urn:uuid:1225c695-cfb8-4ebb-aaaa-80da344efa6a",
-                                "Atom-Powered Robots Run Amok",
-                                new DateTime(2003, 12, 13, 18, 30, 2, DateTimeKind.Utc));
+AtomEntry entry = new AtomEntry(
+    "urn:uuid:1225c695-cfb8-4ebb-aaaa-80da344efa6a",
+    "Atom-Powered Robots Run Amok",
+    new DateTime(2003, 12, 13, 18, 30, 2, DateTimeKind.Utc));
 entry.Add(new AtomLink("http://example.org/2003/12/13/atom03"));
 entry.Summary = "Some text.";
 feed.Add(entry);
